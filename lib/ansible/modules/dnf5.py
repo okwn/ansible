@@ -95,8 +95,8 @@ options:
     default: "no"
   exclude:
     description:
-      - Package name(s) to exclude when O(state=present) or O(state=latest). This can be a
-        list or a comma separated string.
+      - Package name(s) to exclude when O(state=present) or O(state=latest).
+      - Accepts a list of package names or a comma-separated string of names.
     type: list
     elements: str
     default: []
