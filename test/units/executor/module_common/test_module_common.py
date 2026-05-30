@@ -145,7 +145,7 @@ class TestDetectionRegexes:
         b'from ..release import __version__',
         b'from .. import release',
         b'from ansible.modules.system import ping',
-        b'from ansible_collecitons.my_ns.my_col.plugins.modules import function',
+        b'from ansible_collections.my_ns.my_col.plugins.modules import function',
     )
 
     OFFSET = os.path.dirname(os.path.dirname(amc.__file__))
